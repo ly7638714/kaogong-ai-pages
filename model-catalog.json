@@ -1,0 +1,322 @@
+{
+  "schema": "ly-model-catalog/v1",
+  "version": "2026.12-r2-remote-202612261150",
+  "updatedAt": 1798285840532,
+  "source": "official-pages-and-openrouter-public-api",
+  "registryVersion": "2026.12-r2",
+  "models": {
+    "text": {
+      "zhipu": [
+        {
+          "id": "glm-5.1",
+          "label": "glm-5.1（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+        }
+      ],
+      "qwen": [
+        {
+          "id": "qwen3.8-max-0902",
+          "label": "qwen3.8-max-0902（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://help.aliyun.com/zh/model-studio/model-pricing"
+        }
+      ],
+      "stepfun": [
+        {
+          "id": "step-3.5-flash",
+          "label": "step-3.5-flash（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://platform.stepfun.com/docs/zh/guides/pricing/details"
+        },
+        {
+          "id": "step-3.5-flash-2603",
+          "label": "step-3.5-flash-2603（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://platform.stepfun.com/docs/zh/guides/pricing/details"
+        }
+      ],
+      "doubao": [
+        {
+          "id": "doubao-seed-2.0-pro",
+          "label": "doubao-seed-2.0-pro（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh"
+        },
+        {
+          "id": "doubao-seed-2.0-lite",
+          "label": "doubao-seed-2.0-lite（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh"
+        },
+        {
+          "id": "doubao-seed-2.0-mini",
+          "label": "doubao-seed-2.0-mini（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh"
+        }
+      ],
+      "openrouter": [
+        {
+          "id": "openai/gpt-6.2-cyber",
+          "label": "openai/gpt-6.2-cyber（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "anthropic/claude-sonnet-5.6",
+          "label": "anthropic/claude-sonnet-5.6（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "label": "deepseek/deepseek-v4.1-flash-1214（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "google/gemini-4-neon",
+          "label": "google/gemini-4-neon（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "openai/gpt-6.2-astra-pro",
+          "label": "openai/gpt-6.2-astra-pro（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "openai/gpt-6.2-astra",
+          "label": "openai/gpt-6.2-astra（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "openai/gpt-6.2-sol-pro",
+          "label": "openai/gpt-6.2-sol-pro（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "google/gemini-4-hydrogen",
+          "label": "google/gemini-4-hydrogen（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "google/gemini-4-carbon",
+          "label": "google/gemini-4-carbon（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "anthropic/claude-fable-5.2",
+          "label": "anthropic/claude-fable-5.2（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "anthropic/claude-mythos-5.2",
+          "label": "anthropic/claude-mythos-5.2（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "google/gemini-omni-1.2-flash",
+          "label": "google/gemini-omni-1.2-flash（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "google/gemini-omni-1.1-flash",
+          "label": "google/gemini-omni-1.1-flash（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "z-ai/glm-5.3-flashx-legal",
+          "label": "z-ai/glm-5.3-flashx-legal（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "openai/gpt-5.6-cyber",
+          "label": "openai/gpt-5.6-cyber（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "anthropic/claude-mythos-5",
+          "label": "anthropic/claude-mythos-5（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "id": "anthropic/claude-mythos-5.1",
+          "label": "anthropic/claude-mythos-5.1（官网新发现·待核验）",
+          "pub": "2026-12",
+          "tag": "",
+          "note": "由官网目录定时检查自动发现；能力、区域与价格待维护者复核，不会自动成为默认模型",
+          "src": "official-discovery",
+          "unreviewed": true,
+          "sourceUrl": "https://openrouter.ai/api/v1/models"
+        }
+      ]
+    },
+    "vision": {},
+    "fig": {}
+  },
+  "sources": [
+    {
+      "provider": "ds",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
+      "ok": true,
+      "detected": 3,
+      "ms": 553
+    },
+    {
+      "provider": "zhipu",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+      "ok": true,
+      "detected": 8,
+      "ms": 263
+    },
+    {
+      "provider": "qwen",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "ok": true,
+      "detected": 12,
+      "ms": 1060
+    },
+    {
+      "provider": "moonshot",
+      "url": "https://platform.kimi.com/docs/pricing/chat.md",
+      "ok": true,
+      "detected": 2,
+      "ms": 554
+    },
+    {
+      "provider": "stepfun",
+      "url": "https://platform.stepfun.com/docs/zh/guides/pricing/details",
+      "ok": true,
+      "detected": 6,
+      "ms": 678
+    },
+    {
+      "provider": "doubao",
+      "url": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "ok": true,
+      "detected": 8,
+      "ms": 1462
+    },
+    {
+      "provider": "openai",
+      "url": "https://openai.com/api/pricing/",
+      "ok": true,
+      "detected": 1,
+      "ms": 1909
+    },
+    {
+      "provider": "openrouter",
+      "url": "https://openrouter.ai/api/v1/models",
+      "ok": true,
+      "detected": 24,
+      "ms": 1853
+    }
+  ],
+  "note": "unreviewed=true 的条目只属于官网发现候选，客户端不会设为默认；维护者复核后把条目固化到 modelRegistry/costTrack 并移除该发现项。"
+}

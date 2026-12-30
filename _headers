@@ -1,0 +1,18 @@
+/index.html
+  Cache-Control: no-cache, no-store, must-revalidate
+/registerSW.js
+  Cache-Control: no-cache, no-store, must-revalidate
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# v3.5.62：题库数据/材料图加长缓存，避免每次点击模块都重新下载 canonical-bank 分片（6MB×8）与材料图。
+/zhenti-v2/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/zhenti-assets/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=604800
+/zhenti/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/ziliao-mat/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800

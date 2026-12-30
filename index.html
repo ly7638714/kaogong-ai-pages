@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#eef4fa" />
+    <meta name="color-scheme" content="light" />
+    <!-- 首次打开默认「白天」模式（用户手动切过黑夜则按记忆）：在样式生效前定好主题，避免先黑后白 -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('xc_theme') === 'dark' ? 'dark' : 'light'
+          document.documentElement.setAttribute('data-ds-theme', t)
+          document.documentElement.setAttribute('data-theme', t)
+          var meta = document.querySelector('meta[name="theme-color"]')
+          if (meta) meta.setAttribute('content', t === 'dark' ? '#0f172a' : '#eef4fa')
+        } catch (e) {}
+      })()
+    </script>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="行测名师AI小助理" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="description" content="行测全题型智能答疑 · 名师方法论蒸馏 · 场景速配 · 答案真值可追溯 · 分组分类/九宫格图推" />
+    <link rel="icon" type="image/png" sizes="512x512" href="./icons/icon-512.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+    <title>行测名师AI小助理</title>
+    <!-- 本地 dev 自愈（v3.16.9）：dev 下清掉历史 preview / 生产构建遗留的 Service Worker 与 CacheStorage。
+         背景：127.0.0.1:5199 这个 origin 既跑过 vite preview（服务 dist），也跑过 vite dev；
+         旧 SW 会把老 index.html 与老 assets 一直喂给浏览器 → 打开 dev 端口却看到「旧版网页」。
+         生产构建里 /@vite/client 与 /src/main.js 都不存在，所以这段在正式站/APP 上不会生效。 -->
+    <script>
+      (function () {
+        function isDev() {
+          return (
+            !!document.querySelector('script[src^="/@vite/client"]') ||
+            !!document.querySelector('script[src^="/src/main.js"]')
+          )
+        }
+        function heal() {
+          if (!isDev()) return
+          try {
+            if (window.navigator && navigator.serviceWorker) {
+              navigator.serviceWorker.getRegistrations().then(function (rs) {
+                rs.forEach(function (r) {
+                  r.unregister()
+                })
+              })
+            }
+            if (window.caches && caches.keys) {
+              caches.keys().then(function (ks) {
+                ks.forEach(function (k) {
+                  caches.delete(k)
+                })
+              })
+            }
+          } catch (e) {}
+        }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', heal)
+        else heal()
+      })()
+    </script>
+    <!-- v3.5.53：首屏即时占位（不依赖 JS/CSS 资源）。pages.dev 等慢网络下，先让用户看到“正在加载”，
+         而不是 header 出来、主内容空白。Vue 挂载到 #app 时会自动覆盖它。 -->
+    <style>
+      #boot-splash{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;padding:24px;background:#f7f2e8;color:#17283a;font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;text-align:center}
+      #boot-splash .bs-mark{width:56px;height:56px;border-radius:17px;display:grid;place-items:center;background:#9f3528;color:#fff;font:900 21px/1 "Microsoft YaHei",sans-serif;letter-spacing:.04em;box-shadow:0 14px 30px -18px rgba(159,53,40,.7)}
+      #boot-splash b{font-size:17px;letter-spacing:.01em}
+      #boot-splash .bs-bar{width:170px;height:4px;border-radius:999px;background:rgba(23,40,58,.12);overflow:hidden}
+      #boot-splash .bs-bar i{display:block;width:38%;height:100%;border-radius:999px;background:#9f3528;animation:bs-slide 1.15s ease-in-out infinite}
+      #boot-splash small{max-width:330px;color:#5b6675;font-size:12px;line-height:1.7}
+      html[data-theme='dark'] #boot-splash{background:#0f172a;color:#eef4fa}
+      html[data-theme='dark'] #boot-splash small{color:#9fb0c2}
+      html[data-theme='dark'] #boot-splash .bs-bar{background:rgba(255,255,255,.14)}
+      @keyframes bs-slide{0%{transform:translateX(-110%)}100%{transform:translateX(370%)}}
+      @media (prefers-reduced-motion:reduce){#boot-splash .bs-bar i{animation:none;width:100%}}
+    </style>
+    <script type="module" crossorigin src="./assets/index-DRkN7Zrs.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/vendorVue-CpAmEXZd.js">
+    <link rel="modulepreload" crossorigin href="./assets/petRuntime-DthqjQeQ.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendorDocs-CLOWoKtz.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-Bg8nm2A3.css">
+  <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+  <body>
+    <div id="app">
+      <div id="boot-splash" role="status" aria-live="polite">
+        <span class="bs-mark" aria-hidden="true">LY</span>
+        <b>正在加载学习台…</b>
+        <span class="bs-bar" aria-hidden="true"><i></i></span>
+        <small id="bs-tip">首次打开需要下载界面资源；网络较慢时请稍候，或使用 APP 离线版。</small>
+      </div>
+    </div>
+    <script>
+      setTimeout(function () {
+        var el = document.getElementById('bs-tip')
+        if (el) el.textContent = '网络较慢：可以刷新重试，或直接使用 APP 离线版；本页已下载的资源会被浏览器缓存。'
+      }, 7000)
+    </script>
+  </body>
+</html>
