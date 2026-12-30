@@ -71,6 +71,7 @@ MuMu 真机 WebView 数据：
 - 大小：168,178,753 字节（160.39 MB）
 - SHA-256：`EF3B61837C8C35B89AAE5B0BDB3D435BB04483DFD0E6AC61B016CC947CFB5DD1`
 - MuMu：覆盖安装成功；`versionName=3.5.67-nh`、`versionCode=405067`；冷启动 490ms；进程存活；logcat 无 FATAL；截图 `output/verify/v3567_mumu_final.png` 显示登录门正常渲染。
+- 微信：同一份已校验 APK 已发送到“文件传输助手”，19:24 复核气泡为 `行测AI小助手-v3.5.67.apk 160.4M 微信电脑版`，无“上传中”、百分比进度或失败标识。
 
 ## 五、仍存在的边界
 
