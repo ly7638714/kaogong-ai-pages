@@ -1,6 +1,6 @@
 {
  "schema": "ly-zhenti-disputes-v1",
- "generatedAt": "2026-12-28",
+ "generatedAt": "2026-12-30",
  "answerBankFiles": [
   {
    "file": "hqwx-2027-public.json",
@@ -42,11 +42,12 @@
  "sourceCounts": {
   "mit": 5090,
   "moan": 3942,
-  "ly_ai": 1335,
+  "ly_ai": 1437,
   "ly": 57,
   "gt": 6,
-  "ht": 239,
-  "hqwx": 19
+  "ht": 279,
+  "hqwx": 19,
+  "cgzj": 62
  },
  "disputedCount": 383,
  "disputedCanonicalCount": 260,
