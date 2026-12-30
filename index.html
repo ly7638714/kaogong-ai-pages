@@ -74,11 +74,11 @@
       @keyframes bs-slide{0%{transform:translateX(-110%)}100%{transform:translateX(370%)}}
       @media (prefers-reduced-motion:reduce){#boot-splash .bs-bar i{animation:none;width:100%}}
     </style>
-    <script type="module" crossorigin src="./assets/index-DRkN7Zrs.js"></script>
+    <script type="module" crossorigin src="./assets/index-D7sztea7.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/vendorVue-CpAmEXZd.js">
-    <link rel="modulepreload" crossorigin href="./assets/petRuntime-DthqjQeQ.js">
+    <link rel="modulepreload" crossorigin href="./assets/petRuntime-B0-juip1.js">
     <link rel="modulepreload" crossorigin href="./assets/vendorDocs-CLOWoKtz.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-Bg8nm2A3.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-DjV14vnn.css">
   <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
   <body>
     <div id="app">
@@ -92,7 +92,14 @@
     <script>
       setTimeout(function () {
         var el = document.getElementById('bs-tip')
-        if (el) el.textContent = '网络较慢：可以刷新重试，或直接使用 APP 离线版；本页已下载的资源会被浏览器缓存。'
+        if (el) {
+          el.textContent = '网络较慢：已下载的资源会被缓存，下次打开更快；也可先走极速入口或使用 APP 离线版。'
+          var box = document.createElement('span')
+          box.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:2px'
+          box.innerHTML = '<a href="./lite" style="display:inline-block;padding:7px 12px;border-radius:999px;background:#9f3528;color:#fff;font-size:12px;font-weight:700;text-decoration:none">⚡ 极速入口</a>' +
+            '<a href="javascript:location.reload()" style="display:inline-block;padding:7px 12px;border-radius:999px;border:1px solid rgba(23,40,58,.25);color:#17283a;font-size:12px;font-weight:700;text-decoration:none">↻ 刷新重试</a>'
+          if (el.parentNode) el.parentNode.appendChild(box)
+        }
       }, 7000)
     </script>
   </body>
