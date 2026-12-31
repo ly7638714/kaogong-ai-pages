@@ -1,16 +1,16 @@
 {
  "schema": "ly-zhenti-v2",
  "version": 2,
- "generatedAt": "2026-12-27",
+ "generatedAt": "2026-12-31",
  "totalPapers": 112,
  "totalQuestions": 13080,
  "answerCoverage": {
   "verified": 0,
-  "reference_only": 9173,
+  "reference_only": 9157,
   "ai_reference": 994,
   "missing": 2530,
-  "disputed": 383,
-  "scorableReference": 9173,
+  "disputed": 399,
+  "scorableReference": 9157,
   "note": "参考口径按开源多来源/用户提供记录计分，非官方；ai_reference 为 AI 独立参考，非官方且不计分；来源冲突或来源自述不确定的题进入争议池，不自动计分。"
  },
  "note": "LY 自建结构化真题库：文字、数学符号和原卷图形分层保存；答案按来源单独记录，存在分歧时自动进入争议题库。",
@@ -5978,6 +5978,6 @@
   "pureTextEntitiesMerged": 133,
   "rule": "纯文字逐字同题（题干+ABCD+公式+纯文字材料完全一致且无图表/图片分组差异）合并；全部卷面题位保留"
  },
- "disputedOccurrences": 383,
- "disputedCanonical": 260
+ "disputedOccurrences": 399,
+ "disputedCanonical": 274
 }
