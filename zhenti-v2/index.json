@@ -6,11 +6,11 @@
  "totalQuestions": 13080,
  "answerCoverage": {
   "verified": 0,
-  "reference_only": 3670,
+  "reference_only": 9173,
   "ai_reference": 994,
-  "missing": 8033,
+  "missing": 2530,
   "disputed": 383,
-  "scorableReference": 3670,
+  "scorableReference": 9173,
   "note": "参考口径按开源多来源/用户提供记录计分，非官方；ai_reference 为 AI 独立参考，非官方且不计分；来源冲突或来源自述不确定的题进入争议池，不自动计分。"
  },
  "note": "LY 自建结构化真题库：文字、数学符号和原卷图形分层保存；答案按来源单独记录，存在分歧时自动进入争议题库。",
